@@ -29,7 +29,7 @@ $ git branch
 
 ##Now you can work and commit on all files as you wish.
 
-##After you're done committing changes, push your local branch directly to remote using
+#After you're done committing changes, push your local branch directly to remote using
 
 ```
 $ git push origin addXXXXbyYYYY
