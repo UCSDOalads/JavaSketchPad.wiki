@@ -29,11 +29,25 @@ $ git branch
 
 ##Now you can work and commit on all files as you wish.
 
+Before you submit to the remote server, verify that you saved all files by using
+
+```
+$ git status
+On branch addXXXXbyYYYY
+nothing to commit, working tree clean
+```
+You should see the above result.
+
 ###After you're done committing changes, push your local branch directly to remote using
 
 ```
 $ git push origin addXXXXbyYYYY
 ```
 
-Your code will go through a code review process by a reviewer.
+Your code will go through a code review process by a reviewer. 
 
+After your code has been reviewed and merged to develop, you can update your local develop branch using
+
+```
+$ git pull origin develop
+```
