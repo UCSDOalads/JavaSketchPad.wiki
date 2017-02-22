@@ -46,8 +46,13 @@ $ git push origin addXXXXbyYYYY
 
 Your code will go through a code review process by a reviewer. 
 
-After your code has been reviewed and merged to develop, you can update your local develop branch using
+After your code has been reviewed and merged to develop, you can update your local develop branch by 
+1. go back to develop branch.
+2. pull changes from origin/develop.
+3. delete the temporary branch you created.
 
 ```
+$ git checkout develop
 $ git pull origin develop
+$ git branch -d addXXXXbyYYYY
 ```
