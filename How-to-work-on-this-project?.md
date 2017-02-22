@@ -5,9 +5,10 @@ First follow basic git tutorial at http://ieng6.ucsd.edu/~cs15x/labs/lab5_cxvkjf
 ###Before you make any changes, make a copy of the **develop** branch.
 
 
-`$ git clone https://github.com/UCSDOalads/JavaSketchPad.git` by default clones the `master` branch, you need to get the `develop` branch, using the following command
+`git clone` by default clones the `master` branch, you need to get the `develop` branch, using the following command
 
 ```
+$ git clone https://github.com/UCSDOalads/JavaSketchPad.git
 $ cd JavaSketchPad
 $ git branch -a
 $ git checkout -b develop origin/develop
