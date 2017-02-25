@@ -4,9 +4,10 @@ Welcome to the JavaSketchPad wiki!
 
 First follow basic git tutorial at http://ieng6.ucsd.edu/~cs15x/labs/lab5_cxvkjf/index.html.
 Make sure you config git username and password
+```
 $ git config --global user.name <Your Github Username>
 $ git config --global user.email <Your Email>
-
+```
 ###Before you make any changes, make a copy of the **develop** branch.
 
 
