@@ -52,6 +52,7 @@ To get ready for submission, if the develop branch has been updated since the la
 $ git pull origin develop
 $ git merge develop
 ```
+*You should verify that the project compiles and all functions work as expected before you submit the change.*
 
 
 ###After you're done committing changes, push your local branch directly to remote using
