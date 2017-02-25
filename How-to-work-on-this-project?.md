@@ -35,6 +35,9 @@ $ git branch
 
 ##Now you can work and commit on all files as you wish.
 
+
+
+
 Before you submit to the remote server, verify that you saved all files by using
 
 ```
@@ -43,6 +46,13 @@ On branch addXXXXbyYYYY
 nothing to commit, working tree clean
 ```
 You should see the above result.
+
+To get ready for submission, if the develop branch has been updated since the last time you branched, update develop branch, and merge develop branch into current project. Resolve any conflicts.
+```
+$ git pull origin develop
+$ git merge develop
+```
+
 
 ###After you're done committing changes, push your local branch directly to remote using
 
