@@ -49,7 +49,9 @@ You should see the above result.
 
 To get ready for submission, if the develop branch has been updated since the last time you branched, update develop branch, and merge develop branch into current project. Resolve any conflicts.
 ```
+$ git checkout develop
 $ git pull origin develop
+$ git checkout addXXXXbyYYYY
 $ git merge develop
 ```
 *You should verify that the project compiles and all functions work as expected before you submit the change.*
