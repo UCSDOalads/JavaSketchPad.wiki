@@ -8,7 +8,7 @@ Make sure you config git username and password
 $ git config --global user.name <Your Github Username>
 $ git config --global user.email <Your Email>
 ```
-###Before you make any changes, make a copy of the **develop** branch.
+### Before you make any changes, make a copy of the **develop** branch.
 
 
 `git clone` by default clones the `master` branch, you need to get the `develop` branch, using the following command
@@ -22,7 +22,7 @@ $ git checkout -b develop origin/develop
 
 Now you are on the `develop` branch, **before doing any work, create a new branch**. Please do not edit file directly on develop branch, and your new branch should be directly pushed to the remote.
 
-###Create a new branch by
+### Create a new branch by
 ```
 $ git checkout -b addXXXXbyYYYY
 ```
@@ -33,7 +33,7 @@ You can verify that you created a new branch by
 $ git branch
 ```
 
-##Now you can work and commit on all files as you wish.
+## Now you can work and commit on all files as you wish.
 
 
 
@@ -57,7 +57,7 @@ $ git merge develop
 *You should verify that the project compiles and all functions work as expected before you submit the change.*
 
 
-###After you're done committing changes, push your local branch directly to remote using
+### After you're done committing changes, push your local branch directly to remote using
 
 ```
 $ git push origin addXXXXbyYYYY
