@@ -36,9 +36,16 @@ $ git branch
 ## Now you can work and commit on all files as you wish.
 
 
+To commit and add all files, 
+```
+$ git add --all
+$ git commit -m "<commit message>"
+```
 
 
-Before you submit to the remote server, verify that you saved all files by using
+
+
+## Before you submit to the remote server, verify that you saved all files by using
 
 ```
 $ git status
