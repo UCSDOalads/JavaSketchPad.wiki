@@ -65,7 +65,9 @@ $ git push origin addXXXXbyYYYY
 
 Your code will go through a code review process by a reviewer. 
 
-After your code has been reviewed and merged to develop, you can update your local develop branch by 
+Please visit the pull requests tab (the third tab on this page) to create a new pull request. Select `develop` as base branch and your branch `addXXXXbyYYYY` as the compare branch. Verify the file changes and assign a reviewer.
+
+## After your code has been reviewed and merged to develop, you can update your local develop branch by 
 - 1. go back to develop branch.
 - 2. pull changes from origin/develop.
 - 3. delete the temporary branch you created.
