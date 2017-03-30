@@ -85,4 +85,4 @@ $ git pull origin develop
 $ git branch -d addXXXXbyYYYY
 ```
 
-To make new changes go to [create a new branch](### Create a new branch by)  section
+To make new changes go to [create a new branch](###Create a new branch by)  section
