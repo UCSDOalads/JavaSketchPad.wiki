@@ -1,3 +1,6 @@
+Unable to specify names now
+
+
 **add** [component_type1] [component_type2]...[component_name]
 
 Add a new paint component and give it a name.
