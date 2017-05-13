@@ -30,7 +30,7 @@ Components list:
 
     textBox
 
-to add components with '*' mark, use "add lazy [component type] -c [class name]" to specify a class. If 
+to add components with '*' mark, use "add lazy [component type] [-c class name]" to specify a class. If 
 
 no class is specified, the program will look for the selected class.
 
