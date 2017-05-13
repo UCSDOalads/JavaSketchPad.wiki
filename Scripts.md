@@ -1,9 +1,8 @@
 Unable to specify names now
 
 
-**add** [component_type1] [component_type2]...[component_name]
-
-Add a new paint component and give it a name.
+**add** [component_type1] [component_type2]...
+Add a new paint component
 
 Components list:
 
@@ -31,7 +30,7 @@ Components list:
 
     textBox
 
-to add components with '*' mark, use "add lazy [component type] -c [class name] [component name]" to specify a class. If 
+to add components with '*' mark, use "add lazy [component type] -c [class name]" to specify a class. If 
 
 no class is specified, the program will look for the selected class.
 
@@ -88,3 +87,6 @@ Update an component. If no name is specified, the program will look for the sele
 **remove** [component_name]
 
 Update an component. If no name is specified, the program will remove all selected components.
+
+**name** [component_name]
+Name the last added component
