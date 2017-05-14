@@ -6,7 +6,8 @@ Our project goal is to create a visual exploration of Java API. JavaSketchPad wi
 ```
     1. allow beginners to learn all programming languages visually
     2. enable developers to program faster through visual coding in all programming languages
-    3. make visualization of all of Java API possible, bypassing the old way of looking through the functionalities in online tedious documentations
+    3. make visualization of all of Java API possible, bypassing the old way of looking through
+       the functionalities in online tedious documentations
 ```
 
 Currently JavaSketchPad support partially success usage in Java, and most of the development happens in develop branch.
