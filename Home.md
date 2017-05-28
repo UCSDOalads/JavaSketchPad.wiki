@@ -10,4 +10,4 @@ Our project goal is to create a visual exploration of Java API. JavaSketchPad wi
        the functionalities in online tedious documentations
 ```
 
-Currently JavaSketchPad support partially success usage in Java, and most of the development happens in develop branch.
+Currently JavaSketchPad support partially success usage in Java. Most of the development happens in develop branch, and we will push into Master branch every once in a while for the published version.
