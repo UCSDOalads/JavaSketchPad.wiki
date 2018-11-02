@@ -24,9 +24,9 @@ Now you are on the `develop` branch, **before doing any work, create a new branc
 
 ### Create a new branch by
 ```
-$ git checkout -b addXXXXbyYYYY
+$ git checkout -b <YOUR_NAME>/addXXXX
 ```
-where `XXXX` is the Changes you want to make and `YYYY` is your name.
+where `XXXX` is the Changes you want to make.
 
 You can verify that you created a new branch by
 ```
@@ -49,7 +49,7 @@ $ git commit -m "<commit message>"
 
 ```
 $ git status
-On branch addXXXXbyYYYY
+On branch <YOUR_NAME>/addXXXX
 nothing to commit, working tree clean
 ```
 You should see the above result.
@@ -58,7 +58,7 @@ To get ready for submission, if the develop branch has been updated since the la
 ```
 $ git checkout develop
 $ git pull origin develop
-$ git checkout addXXXXbyYYYY
+$ git checkout <YOUR_NAME>/addXXXX
 $ git merge develop
 ```
 *You should verify that the project compiles and all functions work as expected before you submit the change.*
@@ -67,7 +67,7 @@ $ git merge develop
 ### After you're done committing changes, push your local branch directly to remote using
 
 ```
-$ git push origin addXXXXbyYYYY
+$ git push origin <YOUR_NAME>/addXXXX
 ```
 
 Your code will go through a code review process by a reviewer. 
@@ -82,7 +82,7 @@ Please visit the pull requests tab (the third tab on this page) to create a new 
 ```
 $ git checkout develop
 $ git pull origin develop
-$ git branch -d addXXXXbyYYYY
+$ git branch -d <YOUR_NAME>/addXXXX
 ```
 
 To make new changes go to [create a new branch](#create-a-new-branch-by)  section
