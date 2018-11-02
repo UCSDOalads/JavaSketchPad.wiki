@@ -72,7 +72,7 @@ $ git push origin <YOUR_NAME>/addXXXX
 
 Your code will go through a code review process by a reviewer. 
 
-Please visit the pull requests tab (the third tab on this page) to create a new pull request. Select `develop` as base branch and your branch `addXXXXbyYYYY` as the compare branch. Verify the file changes and assign a reviewer.
+Please visit the pull requests tab (the third tab on this page) to create a new pull request. Select `develop` as base branch and your branch `<YOUR_NAME>/addXXXX` as the compare branch. Verify the file changes and assign a reviewer.
 
 ## After your code has been reviewed and merged to develop, you can update your local develop branch by 
 - 1. go back to develop branch.
